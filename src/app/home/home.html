@@ -1,0 +1,31 @@
+<div class="text-center">
+
+  <!-- Search Input -->
+  <div class="d-flex justify-content-center mt-3">
+    <input
+      type="text"
+      class="form-control w-50"
+      placeholder="Enter city name"
+      [(ngModel)]="cityName"
+    />
+    <button class="btn btn-primary ms-2" (click)="getWeather()">Search</button>
+  </div>
+
+  <!-- Loading -->
+  <div *ngIf="loading" class="mt-3 text-secondary">Loading...</div>
+
+  <!-- Error -->
+  <div *ngIf="error" class="mt-3 text-danger">{{ error }}</div>
+
+  <!-- Weather Result -->
+  <div *ngIf="weatherData" class="mt-4">
+    <div class="card mx-auto shadow-sm text-white p-4" style="background-color: #001f3f; width: 22rem;">
+      <div class="card-body text-center">
+        <h4 class="card-title">{{ weatherData.location.name }}</h4>
+        <h5>{{ weatherData.current.temp_c }}°C</h5>
+        <p>{{ weatherData.current.condition.text }}</p>
+        <button class="btn btn-light mt-1" (click)="saveCity()">Save City</button>
+      </div>
+    </div>
+  </div>
+</div>

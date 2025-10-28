@@ -1,0 +1,48 @@
+.navbar {
+  background-color: #001f3f !important;
+  padding: 10px 20px;
+}
+
+.navbar-brand {
+  font-weight: 700;
+  color: white !important;
+}
+
+.navbar-nav .nav-link {
+  color: white !important;
+  font-weight: 500;
+  margin-right: 15px;
+  position: relative;
+  text-decoration: none !important;
+  transition: color 0.3s ease;
+}
+
+/* Hover effect: gold underline */
+.navbar-nav .nav-link:hover {
+  color: #ffd700 !important;
+}
+
+.navbar-nav .nav-link::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0%;
+  height: 2px;
+  background-color: #ffd700;
+  transition: width 0.3s ease;
+}
+
+/* Animated underline on hover */
+.navbar-nav .nav-link:hover::after {
+  width: 100%;
+}
+
+/* Active link style */
+.navbar-nav .nav-link.active {
+  color: #ffd700 !important;
+}
+
+.navbar-nav .nav-link.active::after {
+  width: 100%;
+}
