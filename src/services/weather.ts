@@ -5,8 +5,8 @@ import { Observable } from 'rxjs';
   providedIn: 'root'
 })
 export class Weather {
-  private apiKey = '06991355e47b476eaf945238252310';
-  private baseUrl = 'http://api.weatherapi.com/v1';
+  private apiKey = 'cb7714da770648b97c80cda80e6fbfa4';
+  private baseUrl = 'http://api.weatherstack.com/current';
 
   constructor(private http: HttpClient) {}
 
